@@ -1,0 +1,315 @@
+{
+  "instrument": "piano",
+  "sections": [
+    {
+      "id": "p-grundlagen",
+      "title": "Grundlagen",
+      "description": "Tasten finden, Hände sortieren, erster Akkord.",
+      "skippableFor": ["wiedereinsteiger", "fortgeschritten"],
+      "units": [
+        {
+          "id": "p-hallo",
+          "title": "Die Tastatur",
+          "description": "Orientierung in fünf Minuten.",
+          "minutes": 3,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Schwarze Tasten als Landkarte", "body": "Die schwarzen Tasten kommen in Zweier- und Dreiergruppen. Die weiße Taste direkt links neben jeder Zweiergruppe ist ein C.\n\nSuch dir das C in der Mitte deines Keyboards – von dort geht es los.", "illustration": "piano-keys" },
+            { "type": "info", "title": "Finger haben Nummern", "body": "Daumen = 1, Zeigefinger = 2, Mittelfinger = 3, Ringfinger = 4, kleiner Finger = 5. Das gilt für beide Hände.\n\nDie Hand ist rund, als würdest du einen kleinen Ball halten." }
+          ]
+        },
+        {
+          "id": "p-c",
+          "title": "Dein erster Akkord",
+          "description": "C-Dur: Finger 1, 3 und 5.",
+          "minutes": 3,
+          "teaches": ["C"],
+          "cards": [
+            { "type": "learnChord", "chord": "C", "tip": "Rechts: Daumen auf C, Mittelfinger auf E, kleiner Finger auf G. Links spielst du ein tieferes C mit dem kleinen Finger." },
+            { "type": "pattern", "pattern": "ganze", "chords": ["C"], "bpm": 60, "bars": 4 },
+            { "type": "pattern", "pattern": "viertel", "chords": ["C"], "bpm": 60, "bars": 4 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-erste-akkorde",
+      "title": "Erste Akkorde",
+      "description": "C, G, Am und F – die Vier-Akkorde-Formel.",
+      "skippableFor": ["fortgeschritten"],
+      "units": [
+        {
+          "id": "p-g",
+          "title": "Akkord G",
+          "description": "Die gleiche Handform, nur woanders.",
+          "minutes": 3,
+          "teaches": ["G"],
+          "cards": [
+            { "type": "learnChord", "chord": "G", "tip": "Die Handform bleibt gleich wie bei C: Finger 1, 3, 5. Du verschiebst sie nur nach G." },
+            { "type": "changeDrill", "chords": ["C", "G"], "bpm": 50, "beatsPerChord": 4, "bars": 8 }
+          ]
+        },
+        {
+          "id": "p-am",
+          "title": "Akkord Am",
+          "description": "Nur weiße Tasten, aber Moll.",
+          "minutes": 4,
+          "teaches": ["Am"],
+          "cards": [
+            { "type": "learnChord", "chord": "Am" },
+            { "type": "changeDrill", "chords": ["C", "Am"], "bpm": 50, "beatsPerChord": 4, "bars": 8 },
+            { "type": "changesPerMinute", "chords": ["C", "Am"] }
+          ]
+        },
+        {
+          "id": "p-f",
+          "title": "Akkord F",
+          "description": "F-A-C, wieder nur weiße Tasten.",
+          "minutes": 4,
+          "teaches": ["F"],
+          "cards": [
+            { "type": "learnChord", "chord": "F" },
+            { "type": "changeDrill", "chords": ["F", "C"], "bpm": 50, "beatsPerChord": 4, "bars": 8 },
+            { "type": "changesPerMinute", "chords": ["F", "G"] }
+          ]
+        },
+        {
+          "id": "p-erster-song",
+          "title": "Dein erster Song",
+          "description": "Vier Akkorde, hundert Songs.",
+          "minutes": 5,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Die Vier-Akkorde-Formel", "body": "C – G – Am – F steckt in unzähligen Hits.\n\nWenn ein Wechsel hakt: Spiel lieber nur den Grundton links und lass rechts aus, als anzuhalten. Der Takt ist wichtiger als jeder Ton." },
+            { "type": "changeDrill", "chords": ["C", "G", "Am", "F"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "songSection", "songId": "let-it-be", "section": "chorus" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-wechsel",
+      "title": "Akkordwechsel",
+      "description": "Kurze Wege und neue Moll-Akkorde.",
+      "skippableFor": ["fortgeschritten"],
+      "units": [
+        {
+          "id": "p-kurze-wege",
+          "title": "Kurze Wege",
+          "description": "Umkehrungen: Akkorde ohne Springen.",
+          "minutes": 4,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Liegen lassen, was passt", "body": "C und F teilen sich den Ton C. Statt mit der ganzen Hand zu springen, lässt du das C liegen und bewegst nur die anderen Finger: Aus C-E-G wird C-F-A.\n\nDas nennt man Umkehrung – klingt glatter und spart Weg." },
+            { "type": "learnChord", "chord": "F", "inversion": 2 },
+            { "type": "changeDrill", "chords": ["C", "F"], "bpm": 60, "beatsPerChord": 2, "bars": 8 }
+          ]
+        },
+        {
+          "id": "p-em",
+          "title": "Akkord Em",
+          "description": "E-G-H, ganz ohne schwarze Taste.",
+          "minutes": 4,
+          "teaches": ["Em"],
+          "cards": [
+            { "type": "learnChord", "chord": "Em" },
+            { "type": "changeDrill", "chords": ["C", "Em", "Am", "G"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "p-dm",
+          "title": "Akkord Dm",
+          "description": "D-F-A, der melancholische.",
+          "minutes": 4,
+          "teaches": ["Dm"],
+          "cards": [
+            { "type": "learnChord", "chord": "Dm" },
+            { "type": "changeDrill", "chords": ["Dm", "G", "C"], "bpm": 60, "beatsPerChord": 4, "bars": 12 },
+            { "type": "songSection" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-begleitung",
+      "title": "Begleitmuster",
+      "description": "Vom gehaltenen Akkord zur Pop-Begleitung.",
+      "skippableFor": ["fortgeschritten"],
+      "units": [
+        {
+          "id": "p-b1",
+          "title": "Bass und Akkord",
+          "description": "Links, rechts, links, rechts.",
+          "minutes": 4,
+          "teaches": [],
+          "cards": [
+            { "type": "pattern", "pattern": "bass-akkord", "chords": ["C"], "bpm": 60, "bars": 4 },
+            { "type": "pattern", "pattern": "bass-akkord", "chords": ["C", "G", "Am", "F"], "bpm": 60, "bars": 8 }
+          ]
+        },
+        {
+          "id": "p-b2",
+          "title": "Pop-Begleitung",
+          "description": "Drei-drei-zwei: sofort Radio-Sound.",
+          "minutes": 4,
+          "teaches": [],
+          "cards": [
+            { "type": "pattern", "pattern": "pop", "chords": ["C"], "bpm": 70, "bars": 4 },
+            { "type": "pattern", "pattern": "pop", "chords": ["C", "G", "Am", "F"], "bpm": 70, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "p-b3",
+          "title": "Gebrochene Akkorde",
+          "description": "Töne nacheinander statt zusammen.",
+          "minutes": 4,
+          "teaches": [],
+          "cards": [
+            { "type": "pattern", "pattern": "arpeggio", "chords": ["C"], "bpm": 60, "bars": 4 },
+            { "type": "pattern", "pattern": "arpeggio", "chords": ["Am", "F", "C", "G"], "bpm": 60, "bars": 8 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-neue-akkorde",
+      "title": "Neue Akkorde",
+      "description": "Schwarze Tasten, Septimen und neue Tonarten.",
+      "skippableFor": [],
+      "units": [
+        {
+          "id": "p-d",
+          "title": "Akkord D",
+          "description": "Die erste schwarze Taste.",
+          "minutes": 4,
+          "teaches": ["D"],
+          "cards": [
+            { "type": "learnChord", "chord": "D" },
+            { "type": "changeDrill", "chords": ["G", "D"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "p-e-a",
+          "title": "E und A",
+          "description": "Zwei helle Dur-Akkorde.",
+          "minutes": 4,
+          "teaches": ["E", "A"],
+          "cards": [
+            { "type": "learnChord", "chord": "E" },
+            { "type": "learnChord", "chord": "A" },
+            { "type": "changeDrill", "chords": ["A", "D", "E"], "bpm": 60, "beatsPerChord": 4, "bars": 12 }
+          ]
+        },
+        {
+          "id": "p-7",
+          "title": "Septakkorde",
+          "description": "G7, E7, D7 und A7.",
+          "minutes": 5,
+          "teaches": ["G7", "E7", "D7", "A7"],
+          "cards": [
+            { "type": "learnChord", "chord": "G7" },
+            { "type": "learnChord", "chord": "E7" },
+            { "type": "changeDrill", "chords": ["C", "G7", "Am", "E7"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "learnChord", "chord": "D7" },
+            { "type": "learnChord", "chord": "A7" }
+          ]
+        },
+        {
+          "id": "p-bb-bm",
+          "title": "Bb und Bm",
+          "description": "Zwei Akkorde mit schwarzen Tasten.",
+          "minutes": 4,
+          "teaches": ["Bb", "Bm"],
+          "cards": [
+            { "type": "learnChord", "chord": "Bb" },
+            { "type": "changeDrill", "chords": ["F", "Bb", "C"], "bpm": 60, "beatsPerChord": 4, "bars": 12 },
+            { "type": "learnChord", "chord": "Bm" },
+            { "type": "changeDrill", "chords": ["D", "Bm", "G", "A"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "p-fism-cism",
+          "title": "F#m und C#m",
+          "description": "Moll mit schwarzen Tasten.",
+          "minutes": 4,
+          "teaches": ["F#m", "C#m"],
+          "cards": [
+            { "type": "learnChord", "chord": "F#m" },
+            { "type": "learnChord", "chord": "C#m" },
+            { "type": "changeDrill", "chords": ["A", "F#m", "D", "E"], "bpm": 60, "beatsPerChord": 4, "bars": 8 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p-fortgeschritten",
+      "title": "Für Fortgeschrittene",
+      "description": "Umkehrungen, Septimen-Farben und Moll-Tonarten.",
+      "skippableFor": [],
+      "units": [
+        {
+          "id": "p-umkehrungen",
+          "title": "Umkehrungen",
+          "description": "Jeder Akkord hat drei Gesichter.",
+          "minutes": 5,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Grundstellung, 1. und 2. Umkehrung", "body": "Ein Dreiklang kann mit dem Grundton, der Terz oder der Quinte unten stehen. Der Akkord bleibt derselbe, er klingt nur anders gefärbt.\n\nFür die Begleitung suchst du immer die Umkehrung, die am nächsten liegt." },
+            { "type": "learnChord", "chord": "G", "inversion": 1 },
+            { "type": "learnChord", "chord": "Am", "inversion": 2 },
+            { "type": "changeDrill", "chords": ["C", "G", "Am", "F"], "bpm": 70, "beatsPerChord": 4, "bars": 8 }
+          ]
+        },
+        {
+          "id": "p-maj7",
+          "title": "Weiche Septimen",
+          "description": "Cmaj7, Fmaj7, Am7, Em7, Dm7.",
+          "minutes": 5,
+          "teaches": ["Cmaj7", "Fmaj7", "Am7", "Em7", "Dm7"],
+          "cards": [
+            { "type": "learnChord", "chord": "Cmaj7" },
+            { "type": "learnChord", "chord": "Fmaj7" },
+            { "type": "changeDrill", "chords": ["Cmaj7", "Fmaj7"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "learnChord", "chord": "Am7" },
+            { "type": "learnChord", "chord": "Em7" },
+            { "type": "learnChord", "chord": "Dm7" },
+            { "type": "changeDrill", "chords": ["Dm7", "G7", "Cmaj7", "Am7"], "bpm": 65, "beatsPerChord": 4, "bars": 8 }
+          ]
+        },
+        {
+          "id": "p-sus",
+          "title": "sus-Akkorde",
+          "description": "Spannung und Auflösung.",
+          "minutes": 4,
+          "teaches": ["Dsus4", "Dsus2", "Asus4", "Asus2", "Csus4"],
+          "cards": [
+            { "type": "learnChord", "chord": "Dsus4" },
+            { "type": "learnChord", "chord": "Dsus2" },
+            { "type": "changeDrill", "chords": ["D", "Dsus4", "D", "Dsus2"], "bpm": 60, "beatsPerChord": 2, "bars": 8 },
+            { "type": "learnChord", "chord": "Asus4" },
+            { "type": "learnChord", "chord": "Asus2" },
+            { "type": "learnChord", "chord": "Csus4" }
+          ]
+        },
+        {
+          "id": "p-moll",
+          "title": "Dunkle Tonarten",
+          "description": "Gm, Cm, Eb und Bm7.",
+          "minutes": 5,
+          "teaches": ["Gm", "Cm", "Eb", "Bm7"],
+          "cards": [
+            { "type": "learnChord", "chord": "Gm" },
+            { "type": "learnChord", "chord": "Cm" },
+            { "type": "learnChord", "chord": "Eb" },
+            { "type": "changeDrill", "chords": ["Gm", "Eb", "F", "Gm"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "learnChord", "chord": "Bm7" }
+          ]
+        }
+      ]
+    }
+  ]
+}

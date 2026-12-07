@@ -1,0 +1,578 @@
+[
+  {
+    "id": "knockin-on-heavens-door", "title": "Knockin' on Heaven's Door", "artist": "Bob Dylan", "year": 1973,
+    "genres": ["Klassiker", "Rock"], "difficulty": 1, "bpm": 69, "timeSignature": "4/4", "key": "G", "capo": 0,
+    "chords": ["G", "D", "Am", "C"], "strum": "lagerfeuer", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "hoch",
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["G | D | Am | Am", "G | D | C | C"] },
+      "verse": { "label": "Strophe", "lines": ["G | D | Am | Am", "G | D | C | C", "G | D | Am | Am", "G | D | C | C"] },
+      "chorus": { "label": "Refrain", "lines": ["G | D | Am | Am", "G | D | C | C", "G | D | Am | Am", "G | D | C | C"] }
+    },
+    "form": ["intro", "verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "let-it-be", "title": "Let It Be", "artist": "The Beatles", "year": 1970,
+    "genres": ["Klassiker", "Pop"], "difficulty": 1, "bpm": 72, "timeSignature": "4/4", "key": "C", "capo": 0,
+    "chords": ["C", "G", "Am", "F"], "strum": "ballade", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "hoch",
+    "note": "Im Original klingen kurz Fmaj7 und F6 mit – ein normales F reicht völlig.",
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["C G | Am F | C G | F C"] },
+      "verse": { "label": "Strophe", "lines": ["C G", "Am F", "C G | F C", "C G", "Am F", "C G | F C"] },
+      "chorus": { "label": "Refrain", "lines": ["Am G | F C", "C G | F C"] }
+    },
+    "form": ["intro", "verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "stand-by-me", "title": "Stand by Me", "artist": "Ben E. King", "year": 1961,
+    "genres": ["Klassiker"], "difficulty": 1, "bpm": 118, "timeSignature": "4/4", "key": "A", "capo": 2,
+    "chords": ["G", "Em", "C", "D"], "strum": "lagerfeuer", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "hoch",
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["G | G | Em | Em", "C | D | G | G"] },
+      "verse": { "label": "Strophe", "lines": ["G | G", "Em | Em", "C | D | G | G", "G | G", "Em | Em", "C | D | G | G"] },
+      "chorus": { "label": "Refrain", "lines": ["G | G", "Em | Em", "C | D", "G | G"] }
+    },
+    "form": ["intro", "verse", "chorus", "verse", "chorus", "intro", "chorus"]
+  },
+  {
+    "id": "country-roads", "title": "Take Me Home, Country Roads", "artist": "John Denver", "year": 1971,
+    "genres": ["Klassiker", "Singer-Songwriter"], "difficulty": 3, "bpm": 82, "timeSignature": "4/4", "key": "A", "capo": 2,
+    "chords": ["G", "Em", "D", "C", "F", "D7"], "strum": "lagerfeuer", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "hoch",
+    "note": "Das F in der Bridge geht zur Not auch als Fmaj7.",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["G | Em", "D | C | G | G", "G | Em", "D | C | G | G"] },
+      "chorus": { "label": "Refrain", "lines": ["G | D", "Em | C", "G | D", "C | G"] },
+      "bridge": { "label": "Bridge", "lines": ["Em | D | G | G", "C | G | D | D", "Em | F | C | G", "D | D7"] }
+    },
+    "form": ["verse", "chorus", "verse", "chorus", "bridge", "chorus", "chorus"]
+  },
+  {
+    "id": "leaving-on-a-jet-plane", "title": "Leaving on a Jet Plane", "artist": "John Denver", "year": 1966,
+    "genres": ["Singer-Songwriter", "Klassiker"], "difficulty": 1, "bpm": 96, "timeSignature": "4/4", "key": "G", "capo": 0,
+    "chords": ["G", "C", "D"], "strum": "lagerfeuer", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "hoch",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["G | C", "G | C", "G | C | D | D", "G | C", "G | C", "G | C | D | D"] },
+      "chorus": { "label": "Refrain", "lines": ["G | C", "G | C", "G | C | D | D", "G | C", "G | C", "G | C | D | D"] }
+    },
+    "form": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "blowin-in-the-wind", "title": "Blowin' in the Wind", "artist": "Bob Dylan", "year": 1963,
+    "genres": ["Singer-Songwriter", "Klassiker"], "difficulty": 1, "bpm": 88, "timeSignature": "4/4", "key": "D", "capo": 7,
+    "chords": ["G", "C", "D", "Em"], "strum": "lagerfeuer", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "mittel",
+    "note": "Kapo 7 trifft die Originaltonart. Ohne Kapo klingt es tiefer – zum Mitsingen oft angenehmer.",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["G C | G", "G C | D", "G C | G", "G C | D", "G C | G", "G C | D"] },
+      "chorus": { "label": "Refrain", "lines": ["C D | G Em", "C D | G"] }
+    },
+    "form": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "bad-moon-rising", "title": "Bad Moon Rising", "artist": "Creedence Clearwater Revival", "year": 1969,
+    "genres": ["Rock", "Klassiker"], "difficulty": 1, "bpm": 179, "timeSignature": "4/4", "key": "D", "capo": 0,
+    "chords": ["D", "A", "G"], "strum": "rock", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "hoch",
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["D A | G D", "D A | G D"] },
+      "verse": { "label": "Strophe", "lines": ["D A | G D", "D A | G D", "D A | G D", "D A | G D"] },
+      "chorus": { "label": "Refrain", "lines": ["G | G", "D | D", "A | G | D | D"] }
+    },
+    "form": ["intro", "verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "have-you-ever-seen-the-rain", "title": "Have You Ever Seen the Rain", "artist": "Creedence Clearwater Revival", "year": 1970,
+    "genres": ["Rock", "Klassiker"], "difficulty": 2, "bpm": 116, "timeSignature": "4/4", "key": "C", "capo": 0,
+    "chords": ["C", "G", "F", "Em", "Am"], "strum": "rock", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "hoch",
+    "note": "Im Original läuft im Refrain der Bass nach unten (C – C/B – Am). Em ist die einfache Variante dafür.",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["C | C", "C | G", "G | C", "C | C", "C | G", "G | C"] },
+      "chorus": { "label": "Refrain", "lines": ["F | G | C Em | Am", "F | G | C Em | Am", "F | G | C | C"] }
+    },
+    "form": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "sweet-home-alabama", "title": "Sweet Home Alabama", "artist": "Lynyrd Skynyrd", "year": 1974,
+    "genres": ["Rock", "Klassiker"], "difficulty": 1, "bpm": 98, "timeSignature": "4/4", "key": "D", "capo": 0,
+    "chords": ["D", "C", "G"], "strum": "rock", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "hoch",
+    "note": "Oft mit Cadd9 statt C gespielt – klingt noch näher am Original.",
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["D C | G", "D C | G"] },
+      "verse": { "label": "Strophe", "lines": ["D C | G", "D C | G", "D C | G", "D C | G"] },
+      "chorus": { "label": "Refrain", "lines": ["D C | G", "D C | G", "D C | G", "D C | G"] }
+    },
+    "form": ["intro", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "brown-eyed-girl", "title": "Brown Eyed Girl", "artist": "Van Morrison", "year": 1967,
+    "genres": ["Klassiker", "Pop"], "difficulty": 2, "bpm": 150, "timeSignature": "4/4", "key": "G", "capo": 0,
+    "chords": ["G", "C", "D", "Em", "D7"], "strum": "lagerfeuer", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "hoch",
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["G | C | G | D", "G | C | G | D"] },
+      "verse": { "label": "Strophe", "lines": ["G | C", "G | D", "G | C", "G | D", "G | C", "G | D", "G | C", "G | D"] },
+      "chorus": { "label": "Refrain", "lines": ["C | D | G | Em", "C | D | G | D"] },
+      "bridge": { "label": "Bridge", "lines": ["D7 | D7", "G C | G D", "G C | G D"] }
+    },
+    "form": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "intro"]
+  },
+  {
+    "id": "aint-no-sunshine", "title": "Ain't No Sunshine", "artist": "Bill Withers", "year": 1971,
+    "genres": ["Klassiker"], "difficulty": 2, "bpm": 76, "timeSignature": "4/4", "key": "Am", "capo": 0,
+    "chords": ["Am", "Em", "G", "Dm"], "strum": "ballade", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "hoch",
+    "note": "Im Original Em7 und Dm7 – Em und Dm passen genauso.",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["Am | Am | Em G | Am", "Am | Am | Em G | Am", "Am | Em | G | Am", "Em | Dm | Am | Am"] },
+      "bridge": { "label": "Bridge", "lines": ["Am | Am", "Am | Am", "Am | Am", "Am | Am"] }
+    },
+    "form": ["verse", "verse", "bridge", "verse"]
+  },
+  {
+    "id": "imagine", "title": "Imagine", "artist": "John Lennon", "year": 1971,
+    "genres": ["Klassiker"], "difficulty": 2, "bpm": 76, "timeSignature": "4/4", "key": "C", "capo": 0,
+    "chords": ["C", "Cmaj7", "F", "Am", "Dm", "G", "G7", "E7"], "strum": "ballade", "pianoPattern": "viertel", "charts": false, "verified": false, "confidence": "hoch",
+    "note": "Ein Klavier-Song – auf der Gitarre klingt er mit dem Balladen-Muster schön.",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["C Cmaj7 | F", "C Cmaj7 | F", "C Cmaj7 | F", "C Cmaj7 | F", "F Am | Dm F", "G | G7"] },
+      "chorus": { "label": "Refrain", "lines": ["F G | C E7", "F G | C E7", "F G | C E7", "F G | C"] }
+    },
+    "form": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "hallelujah", "title": "Hallelujah", "artist": "Leonard Cohen", "year": 1984,
+    "genres": ["Singer-Songwriter", "Klassiker"], "difficulty": 2, "bpm": 56, "timeSignature": "6/8", "key": "C", "capo": 0,
+    "chords": ["C", "Am", "F", "G", "E7"], "strum": "sechsachtel", "pianoPattern": "sechsachtel", "charts": false, "verified": false, "confidence": "hoch",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["C | Am | C | Am", "C | Am | C | Am", "F | G | C | G", "C | F | G", "Am | F", "G | E7 | Am | Am"] },
+      "chorus": { "label": "Refrain", "lines": ["F | F | Am | Am", "F | F | C G | C"] }
+    },
+    "form": ["verse", "chorus", "verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "wish-you-were-here", "title": "Wish You Were Here", "artist": "Pink Floyd", "year": 1975,
+    "genres": ["Rock", "Klassiker"], "difficulty": 3, "bpm": 60, "timeSignature": "4/4", "key": "G", "capo": 0,
+    "chords": ["Em", "G", "A", "C", "D/F#", "Am"], "strum": "ballade", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "hoch",
+    "note": "Das Intro ist eigentlich ein Gitarren-Riff über diesen Akkorden. Im Original steht oft Am/E statt Am.",
+    "sections": {
+      "intro": { "label": "Intro / Zwischenspiel", "lines": ["Em | G | Em | G", "Em | A | Em | A | G | G"] },
+      "verse": { "label": "Strophe", "lines": ["C | D/F#", "Am | G", "D/F# | C", "Am | G"] }
+    },
+    "form": ["intro", "verse", "intro", "verse", "intro", "verse"]
+  },
+  {
+    "id": "zombie", "title": "Zombie", "artist": "The Cranberries", "year": 1994,
+    "genres": ["Rock"], "difficulty": 1, "bpm": 84, "timeSignature": "4/4", "key": "Em", "capo": 0,
+    "chords": ["Em", "C", "G", "D"], "strum": "rock", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "hoch",
+    "note": "Oft mit D/F# statt D gespielt.",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["Em | C", "G | D", "Em | C", "G | D", "Em | C", "G | D", "Em | C", "G | D"] },
+      "chorus": { "label": "Refrain", "lines": ["Em | C", "G | D", "Em | C", "G | D"] }
+    },
+    "form": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "wonderwall", "title": "Wonderwall", "artist": "Oasis", "year": 1995,
+    "genres": ["Rock"], "difficulty": 3, "bpm": 87, "timeSignature": "4/4", "key": "F#m", "capo": 2,
+    "chords": ["Em7", "G", "Dsus4", "A7sus4", "Cadd9", "D/F#"], "strum": "lagerfeuer", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "hoch",
+    "note": "Ring- und kleiner Finger bleiben bei fast allen Akkorden im 3. Bund liegen – das ist der Trick.",
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["Em7 G | Dsus4 A7sus4", "Em7 G | Dsus4 A7sus4"] },
+      "verse": { "label": "Strophe", "lines": ["Em7 G | Dsus4 A7sus4", "Em7 G | Dsus4 A7sus4", "Em7 G | Dsus4 A7sus4", "Em7 G | Dsus4 A7sus4"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["Cadd9 | Dsus4 | Em7 | Em7", "Cadd9 | Dsus4 | Em7 | Em7", "Cadd9 | Dsus4 | G D/F# | Em7", "A7sus4 | A7sus4"] },
+      "chorus": { "label": "Refrain", "lines": ["Cadd9 Em7 | G Em7", "Cadd9 Em7 | G Em7", "Cadd9 Em7 | G Em7", "Cadd9 Em7 | G Em7"] }
+    },
+    "form": ["intro", "verse", "pre", "verse", "pre", "chorus", "chorus"]
+  },
+  {
+    "id": "im-yours", "title": "I'm Yours", "artist": "Jason Mraz", "year": 2008,
+    "genres": ["Pop"], "difficulty": 2, "bpm": 151, "timeSignature": "4/4", "key": "B", "capo": 4,
+    "chords": ["G", "D", "Em", "C"], "strum": "lagerfeuer", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "hoch",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["G | G", "D | D", "Em | Em", "C | C", "G | G", "D | D", "Em | Em", "C | C"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["G | G", "D | D", "Em | Em", "C | D"] },
+      "chorus": { "label": "Refrain", "lines": ["G | D", "Em | C", "G | D", "Em | C"] }
+    },
+    "form": ["verse", "pre", "chorus", "verse", "pre", "chorus"]
+  },
+  {
+    "id": "viva-la-vida", "title": "Viva la Vida", "artist": "Coldplay", "year": 2008,
+    "genres": ["Pop", "Rock"], "difficulty": 3, "bpm": 138, "timeSignature": "4/4", "key": "Ab", "capo": 1,
+    "chords": ["C", "D", "G", "Em", "Bm"], "strum": "achtel", "pianoPattern": "viertel", "charts": false, "verified": false, "confidence": "hoch",
+    "note": "Das Bm am Ende des Refrains geht zur Not auch als Bm7 (ohne Barré).",
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["C | D | G | Em", "C | D | G | Em"] },
+      "verse": { "label": "Strophe", "lines": ["C | D", "G | Em", "C | D", "G | Em", "C | D", "G | Em", "C | D", "G | Em"] },
+      "chorus": { "label": "Refrain", "lines": ["C | D", "G | Em", "C | D", "G | Em", "C | D", "G | Em", "C | D", "Bm | Em"] }
+    },
+    "form": ["intro", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "hey-soul-sister", "title": "Hey, Soul Sister", "artist": "Train", "year": 2009,
+    "genres": ["Pop"], "difficulty": 2, "bpm": 97, "timeSignature": "4/4", "key": "E", "capo": 4,
+    "chords": ["C", "G", "Am", "F"], "strum": "lagerfeuer", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "hoch",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["C | G", "Am | F", "C | G", "Am | F", "C | G", "Am | F", "G | G"] },
+      "chorus": { "label": "Refrain", "lines": ["C | G", "Am | F | G", "C | G", "C | G", "Am | F | G | C"] }
+    },
+    "form": ["verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "count-on-me", "title": "Count on Me", "artist": "Bruno Mars", "year": 2010,
+    "genres": ["Pop"], "difficulty": 2, "bpm": 89, "timeSignature": "4/4", "key": "C", "capo": 0,
+    "chords": ["C", "Em", "Am", "G", "F", "Dm"], "strum": "lagerfeuer", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "mittel",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["C | Em", "Am | G F", "C | Em", "Am | G F"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["Dm | Em", "F | G"] },
+      "chorus": { "label": "Refrain", "lines": ["C | Em", "Am | G", "F | C | Em", "Am | G", "F | G | C"] }
+    },
+    "form": ["verse", "pre", "chorus", "verse", "pre", "chorus"]
+  },
+  {
+    "id": "someone-like-you", "title": "Someone Like You", "artist": "Adele", "year": 2011,
+    "genres": ["Pop"], "difficulty": 2, "bpm": 68, "timeSignature": "4/4", "key": "A", "capo": 2,
+    "chords": ["G", "D", "Em", "C"], "strum": "ballade", "pianoPattern": "arpeggio", "charts": false, "verified": false, "confidence": "hoch",
+    "note": "Im Original steht in der Strophe D/F# statt D.",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["G | D", "Em | C", "G | D", "Em | C"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["D | Em | C", "D | Em | C", "D | Em", "C | D"] },
+      "chorus": { "label": "Refrain", "lines": ["G | D | Em | C", "G | D | Em | C", "G | D", "Em | C", "G | D | C | C"] }
+    },
+    "form": ["verse", "verse", "pre", "chorus", "verse", "pre", "chorus", "chorus"]
+  },
+  {
+    "id": "let-her-go", "title": "Let Her Go", "artist": "Passenger", "year": 2012,
+    "genres": ["Singer-Songwriter", "Pop"], "difficulty": 3, "bpm": 75, "timeSignature": "4/4", "key": "G", "capo": 7,
+    "chords": ["F", "G", "Am", "C", "Em"], "strum": "lagerfeuer", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "mittel",
+    "note": "F geht auch als Fmaj7. Kapo 7 klingt nach Original.",
+    "sections": {
+      "chorus": { "label": "Refrain", "lines": ["F | G | Am | Am", "F | G | C | C", "F | G | Am | F G", "F | G | Am | Am", "F | G | C | C", "F | G | Am | F G"] },
+      "verse": { "label": "Strophe", "lines": ["Am | F | G", "Em | Am", "F | G", "Am | F | G", "Em | Am", "F | G"] }
+    },
+    "form": ["chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "ho-hey", "title": "Ho Hey", "artist": "The Lumineers", "year": 2012,
+    "genres": ["Indie", "Singer-Songwriter"], "difficulty": 1, "bpm": 80, "timeSignature": "4/4", "key": "C", "capo": 0,
+    "chords": ["C", "F", "Am", "G"], "strum": "viertel", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "mittel",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["C | C", "C | C", "C | C", "F | C", "C | C", "F | C"] },
+      "chorus": { "label": "Refrain", "lines": ["Am | G | C | C", "F | F", "Am | G | C | C", "C | C"] }
+    },
+    "form": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "riptide", "title": "Riptide", "artist": "Vance Joy", "year": 2013,
+    "genres": ["Indie", "Pop"], "difficulty": 1, "bpm": 102, "timeSignature": "4/4", "key": "Db", "capo": 1,
+    "chords": ["Am", "G", "C", "F"], "strum": "achtel", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "mittel",
+    "note": "Ein Ukulele-Klassiker. Das F kommt nur in der Bridge vor.",
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["Am | G | C | C", "Am | G | C | C"] },
+      "verse": { "label": "Strophe", "lines": ["Am | G | C | C", "Am | G | C | C", "Am | G | C | C", "Am | G | C | C"] },
+      "chorus": { "label": "Refrain", "lines": ["Am | G | C | C", "Am | G | C | C", "Am | G | C | C", "Am | G | C | C", "Am | G | C | C", "Am | G | C | C"] },
+      "bridge": { "label": "Bridge", "lines": ["Am | G | C | F", "Am | G | C | F"] }
+    },
+    "form": ["intro", "verse", "chorus", "verse", "chorus", "bridge", "chorus"]
+  },
+  {
+    "id": "budapest", "title": "Budapest", "artist": "George Ezra", "year": 2014,
+    "genres": ["Indie", "Pop"], "difficulty": 1, "bpm": 128, "timeSignature": "4/4", "key": "F", "capo": 5,
+    "chords": ["C", "F", "G"], "strum": "lagerfeuer", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "mittel",
+    "note": "Mit Kapo 5 klingen C, F und G wie das Original (F, Bb, C).",
+    "sources": ["https://guitartabsexplorer.com/ezra-george/budepest-chords", "https://guitartabs.cc/tabs/g/george_ezra/budapest_crd_ver_2.html"],
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["C | C", "C | C", "C | C", "C | C"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["F | F", "F | F", "C | C"] },
+      "chorus": { "label": "Refrain", "lines": ["G | G", "F | C", "G | G", "F | C"] }
+    },
+    "form": ["verse", "pre", "verse", "pre", "chorus", "verse", "pre", "chorus", "chorus"]
+  },
+  {
+    "id": "perfect", "title": "Perfect", "artist": "Ed Sheeran", "year": 2017,
+    "genres": ["Pop"], "difficulty": 2, "bpm": 63, "timeSignature": "12/8", "key": "Ab", "capo": 1,
+    "chords": ["G", "Em", "C", "D"], "strum": "sechsachtel", "pianoPattern": "sechsachtel", "charts": false, "verified": false, "confidence": "hoch",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["G | G", "Em | Em", "C | C", "D | D", "G | G", "Em | Em", "C | C", "D | D"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["G | Em", "C | D", "G | Em", "C | D", "Em | C", "G | D", "Em | C | D"] },
+      "chorus": { "label": "Refrain", "lines": ["Em | C | G | D", "Em | C | G | D", "Em | C | G | D", "Em D | C D | G"] }
+    },
+    "form": ["verse", "pre", "chorus", "verse", "pre", "chorus", "chorus"]
+  },
+  {
+    "id": "shallow", "title": "Shallow", "artist": "Lady Gaga & Bradley Cooper", "year": 2018,
+    "genres": ["Pop"], "difficulty": 2, "bpm": 96, "timeSignature": "4/4", "key": "G", "capo": 0,
+    "chords": ["Em", "D/F#", "G", "C", "D", "Am"], "strum": "lagerfeuer", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "mittel",
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["Em D/F# | G", "C | G D", "Em D/F# | G", "C | G D"] },
+      "chorus": { "label": "Refrain", "lines": ["Am | D | G D | Em", "Em | Am", "D | G D | Em", "Am | D"] }
+    },
+    "form": ["verse", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "ueber-den-wolken", "title": "Über den Wolken", "artist": "Reinhard Mey", "year": 1974,
+    "genres": ["Singer-Songwriter", "Klassiker"], "difficulty": 1, "bpm": 112, "timeSignature": "4/4", "key": "G", "capo": 0,
+    "chords": ["G", "Am", "D", "C", "Em"], "strum": "lagerfeuer", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "mittel",
+    "sources": ["https://www.guitartabsexplorer.com/mey-reinhard/ueber-den-wolken-chords"],
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["G | Am", "D | G", "G | Am", "D | G", "Am | Am", "D | G", "Am | Am", "D | G"] },
+      "chorus": { "label": "Refrain", "lines": ["G | C", "D | G", "Em | Am", "D | G", "C | G", "D | G"] }
+    },
+    "form": ["verse", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "symphonie", "title": "Symphonie", "artist": "Silbermond", "year": 2004,
+    "genres": ["Deutschpop"], "difficulty": 3, "bpm": 72, "timeSignature": "4/4", "key": "Bb", "capo": 3,
+    "chords": ["D", "G", "Em7", "Cadd9", "Bm", "Dsus4", "A7sus4"], "strum": "ballade", "pianoPattern": "arpeggio", "charts": false, "verified": false, "confidence": "mittel",
+    "note": "Album-Version mit Kapo 3. Die Quelle nennt für Live-Versionen Kapo 1.",
+    "sources": ["https://www.guitartabsexplorer.com/silbermond/symphonie-chords"],
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["D | D"] },
+      "verse": { "label": "Strophe", "lines": ["G | G", "Em7 | Em7", "Cadd9 | Cadd9", "Bm | Bm", "Dsus4 | Dsus4", "G | G", "Em7 | Em7", "Cadd9 | Cadd9", "Bm | Bm", "Dsus4 | Dsus4"] },
+      "chorus": { "label": "Refrain", "lines": ["G | G", "D | D", "Em7 | Em7", "D | D", "Dsus4 | Dsus4", "G | G", "D | D", "Em7 | Em7", "D | D", "Dsus4 | Dsus4"] },
+      "pre": { "label": "Zwischenteil", "lines": ["G | G", "Em7 | Em7", "Cadd9 | Cadd9", "Bm | Bm", "Dsus4 | Dsus4"] },
+      "chorusEnd": { "label": "Letzter Refrain", "lines": ["G | G", "D | D", "Em7 | Em7", "D | D", "A7sus4 | A7sus4", "G | G", "D | D", "Em7 | Em7", "D | D", "G | G"] }
+    },
+    "form": ["intro", "verse", "chorus", "pre", "chorus", "chorusEnd"]
+  },
+  {
+    "id": "durch-den-monsun", "title": "Durch den Monsun", "artist": "Tokio Hotel", "year": 2005,
+    "genres": ["Deutschpop", "Rock"], "difficulty": 3, "bpm": 112, "timeSignature": "4/4", "key": "Em", "capo": 0,
+    "chords": ["E", "C", "Am", "G", "Asus4", "A", "D", "Em", "Bm", "Cmaj7", "Esus4", "Csus4"], "strum": "rock", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "mittel",
+    "note": "Nutzer-Transkription; die Akkordwechsel innerhalb der Zeilen sind ungefähr.",
+    "sources": ["https://www.songsterr.com/a/wsa/tokio-hotel-durch-den-monsun-chords-s546"],
+    "sections": {
+      "verse1": { "label": "Strophe 1", "lines": ["E | C | E", "C | E", "C | Am | G", "E | C | E", "C | E", "C | Asus4 | A"] },
+      "chorus": { "label": "Refrain", "lines": ["C", "D", "Em", "Bm", "C", "D", "Bm | Em", "Cmaj7 | D"] },
+      "verse2": { "label": "Strophe 2", "lines": ["E | C", "E | C", "C | Em", "C | E", "C | A | G", "C | E", "C | E", "C | Asus4 | A"] },
+      "bridge": { "label": "Bridge", "lines": ["Esus4 | E | Csus4 | C", "Esus4 | E | Csus4 | C", "Esus4 | E | Csus4 | C", "Esus4 | E | Csus4 | C"] },
+      "outro": { "label": "Outro", "lines": ["Cmaj7", "E | Cmaj7", "E | Cmaj7"] }
+    },
+    "form": ["verse1", "chorus", "verse2", "chorus", "bridge", "chorus", "outro"]
+  },
+  {
+    "id": "haus-am-see", "title": "Haus am See", "artist": "Peter Fox", "year": 2008,
+    "genres": ["Deutschpop"], "difficulty": 4, "bpm": 123, "timeSignature": "4/4", "key": "Eb", "capo": 0,
+    "chords": [], "strum": "rock", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "niedrig", "incomplete": true,
+    "note": "Akkordblatt fehlt noch: Die gefundenen Quellen waren widersprüchlich. Trag die Akkorde gern selbst ein, dann wird der Song freigeschaltet.",
+    "sections": {},
+    "form": []
+  },
+  {
+    "id": "tage-wie-diese", "title": "Tage wie diese", "artist": "Die Toten Hosen", "year": 2012,
+    "genres": ["Rock", "Deutschpop"], "difficulty": 2, "bpm": 97, "timeSignature": "4/4", "key": "D", "capo": 0,
+    "chords": ["D", "Bm", "G", "C", "G/B", "Em", "A"], "strum": "rock", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "niedrig",
+    "note": "Die Strophen laufen über das Riff. Einzige Quelle ist unbewertet – bitte besonders prüfen. C9 ist hier als C notiert.",
+    "sources": ["https://www.guitartabs.cc/tabs/d/die_toten_hosen/tage_wie_dieser_tab.html"],
+    "sections": {
+      "riff": { "label": "Riff / Strophe", "lines": ["D | Bm | G | C G/B", "D | C G/B | D"] },
+      "chorusA": { "label": "Refrain", "lines": ["D | G", "Em | G", "A | D"] },
+      "chorusB": { "label": "Refrain 2", "lines": ["D | G", "Em | G", "C | G | D", "C | G | D"] }
+    },
+    "form": ["riff", "chorusA", "riff", "chorusB", "riff", "chorusA"]
+  },
+  {
+    "id": "auf-uns", "title": "Auf uns", "artist": "Andreas Bourani", "year": 2014,
+    "genres": ["Deutschpop"], "difficulty": 2, "bpm": 128, "timeSignature": "4/4", "key": "D", "capo": 0,
+    "chords": ["D", "Bm", "A", "G"], "strum": "rock", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "mittel",
+    "note": "Die Quelle notiert Kapo 3 mit B-, G#m-, F#- und E-Griffen. Hier umgerechnet auf die Originaltonart D ohne Kapo.",
+    "sources": ["https://www.guitartabsexplorer.com/bourani-andreas/auf-uns-chords"],
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["D | Bm A"] },
+      "verse": { "label": "Strophe", "lines": ["D | D", "Bm | A", "D | D", "Bm | A", "D | D", "Bm | A", "D | D", "Bm | A"] },
+      "chorus": { "label": "Refrain", "lines": ["G | G", "A | A", "G | G", "A | A", "G | G", "A | D", "G | G", "A | D", "G | G", "A | D", "G A | D"] },
+      "verse2": { "label": "Strophe 2", "lines": ["D | D", "Bm | A", "D | D", "Bm | A"] },
+      "verse3": { "label": "Strophe 3", "lines": ["G | A", "D | Bm", "G | A", "D | Bm"] }
+    },
+    "form": ["intro", "verse", "chorus", "verse2", "chorus", "verse3", "chorus"]
+  },
+  {
+    "id": "lieblingsmensch", "title": "Lieblingsmensch", "artist": "Namika", "year": 2015,
+    "genres": ["Deutschpop"], "difficulty": 1, "bpm": 96, "timeSignature": "4/4", "key": "Bbm", "capo": 6,
+    "chords": ["Em", "G", "C", "D"], "strum": "lagerfeuer", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "mittel",
+    "note": "Kapo 6 laut Quelle (98 Bewertungen). Ohne Kapo klingt es tiefer, passt aber zum Mitsingen.",
+    "sources": ["https://www.guitartabsexplorer.com/namika/lieblingsmensch-chords"],
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["Em | Em", "G | G", "C | C", "D | D", "Em | Em", "G | G", "C | C", "D | D"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["Em G | C", "D | Em", "G | C", "D | D"] },
+      "chorus": { "label": "Refrain", "lines": ["Em | Em", "G C | D", "Em | Em", "G | G", "C | C", "D | D"] },
+      "verse3": { "label": "Strophe 3", "lines": ["Em | G", "C | D", "Em | G", "C | D"] }
+    },
+    "form": ["verse", "pre", "chorus", "pre", "chorus", "verse3", "chorus"]
+  },
+  {
+    "id": "80-millionen", "title": "80 Millionen", "artist": "Max Giesinger", "year": 2016,
+    "genres": ["Deutschpop"], "difficulty": 1, "bpm": 104, "timeSignature": "4/4", "key": "A", "capo": 2,
+    "chords": ["C", "G", "D", "Em"], "strum": "lagerfeuer", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "niedrig",
+    "note": "Die Quelle notiert ohne Kapo (Tonart G); laut Noten ist das Original in A, daher Kapo 2. Refrain und Schluss sind im Blatt unsauber formatiert.",
+    "sources": ["https://www.guitartabsexplorer.com/giesinger-max/80-millionen-chords"],
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["C | G", "D | Em", "C | G", "D | Em", "C | G", "D | Em", "C | G", "D | Em", "C | G", "D | Em", "C | G", "D | D", "C G | D Em"] },
+      "chorus": { "label": "Refrain", "lines": ["C | G | D | Em", "C | G | D | Em", "C | G | D | D"] },
+      "verse3": { "label": "Strophe 3", "lines": ["D | C | G", "D | Em", "C | G", "D | D"] }
+    },
+    "form": ["verse", "chorus", "verse", "chorus", "verse3", "chorus"]
+  },
+  {
+    "id": "komet", "title": "Komet", "artist": "Udo Lindenberg & Apache 207", "year": 2023,
+    "genres": ["Deutschpop"], "difficulty": 1, "bpm": 117, "timeSignature": "4/4", "key": "Gm", "capo": 3,
+    "chords": ["Em", "C", "D"], "strum": "rock", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "niedrig",
+    "note": "Grobe Folge aus einer Harmonie-Analyse (Gm – Eb – F, mit Kapo 3 als Em – C – D). Die Zeilen sind geschätzt.",
+    "sources": ["https://hooktheory.com/theorytab/view/udo-lindenberg-und-apache-207/komet", "https://openmusic.academy/docs/bs5zSYyFrKt8QbEU5xbJHM"],
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["Em | Em", "C | D", "Em | Em", "C | D"] },
+      "chorus": { "label": "Refrain", "lines": ["C | D", "Em D | Em", "C | D", "Em D | Em"] }
+    },
+    "form": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "marmor-stein-und-eisen-bricht", "title": "Marmor, Stein und Eisen bricht", "artist": "Drafi Deutscher", "year": 1965,
+    "genres": ["Schlager", "Klassiker"], "difficulty": 2, "bpm": 115, "timeSignature": "4/4", "key": "E", "capo": 0,
+    "chords": ["E", "B7", "A"], "strum": "rock", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "niedrig",
+    "note": "Die Quelle schreibt B; hier als B7 notiert, das ist leichter und klingt typisch. Der letzte Refrain rückt einen Halbton nach oben (optional).",
+    "sources": ["https://www.songsterr.com/a/wsa/drafi-deutscher-marmor-stein-und-eisen-bricht-chords-s181560"],
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["E | E"] },
+      "verse": { "label": "Strophe", "lines": ["E | E", "B7 | E", "E | E", "B7 | E"] },
+      "chorus": { "label": "Refrain", "lines": ["E | A", "B7 | E", "E | A", "B7 | E", "E | E", "B7 | E", "E | E", "B7 | E"] },
+      "chorusUp": { "label": "Refrain (einen Halbton höher)", "optional": true, "lines": ["F | Bb", "C | F", "F | Bb", "C | F"] }
+    },
+    "form": ["intro", "verse", "chorus", "verse", "chorus", "chorusUp"]
+  },
+  {
+    "id": "ein-stern", "title": "Ein Stern (der deinen Namen trägt)", "artist": "DJ Ötzi & Nik P.", "year": 2007,
+    "genres": ["Schlager"], "difficulty": 1, "bpm": 130, "timeSignature": "4/4", "key": "D", "capo": 0,
+    "chords": ["D", "G", "A"], "strum": "rock", "pianoPattern": "bass-akkord", "charts": false, "verified": false, "confidence": "niedrig",
+    "note": "Gefunden habe ich nur die Strophe (D, G, A). Der Refrain fehlt noch – bitte ergänzen.",
+    "sources": ["https://www.songsterr.com/a/wsa/dj-oetzi-einen-stern-chords-s180883"],
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["D | G", "A | A", "D | D", "G | G", "A | A", "D | D", "D | G", "A | A", "D | D", "G | G", "A | A", "D | D"] }
+    },
+    "form": ["verse", "verse"]
+  },
+  {
+    "id": "atemlos-durch-die-nacht", "title": "Atemlos durch die Nacht", "artist": "Helene Fischer", "year": 2013,
+    "genres": ["Schlager"], "difficulty": 3, "bpm": 128, "timeSignature": "4/4", "key": "A", "capo": 0,
+    "chords": ["A", "F#m", "E", "D"], "strum": "rock", "pianoPattern": "pop", "charts": false, "verified": false, "confidence": "mittel",
+    "note": "Die Quelle schreibt „Fm“; gemeint ist F#m (passt zur Tonart A).",
+    "sources": ["https://www.guitartabsexplorer.com/helene-fischer/atemlos-durch-die-nacht-chords"],
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["A | A", "F#m | E | A", "A | A", "F#m | E | A"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["D | A | E | F#m", "D | A | E | E"] },
+      "chorus": { "label": "Refrain", "lines": ["F#m D | A", "E | F#m", "D | A", "E | F#m", "D | A", "E | F#m", "D | A", "E | F#m"] },
+      "post": { "label": "Schluss", "lines": ["D | A", "E | F#m", "D | A", "E | F#m", "D | D"] }
+    },
+    "form": ["verse", "pre", "chorus", "verse", "pre", "chorus", "post"]
+  },
+  {
+    "id": "last-christmas", "title": "Last Christmas", "artist": "Wham!", "year": 1984,
+    "genres": ["Charts", "Pop", "Klassiker"], "difficulty": 2, "bpm": 108, "timeSignature": "4/4", "key": "D", "capo": 0,
+    "chords": ["D", "Bm", "Em", "A"], "strum": "achtel", "pianoPattern": "pop", "charts": true, "verified": false, "confidence": "hoch",
+    "note": "Ende November 2026 wieder auf Platz 1 der deutschen Charts.",
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["D | D | Bm | Bm", "Em | Em | A | A"] },
+      "chorus": { "label": "Refrain", "lines": ["D | D", "Bm | Bm", "Em | Em", "A | A", "D | D", "Bm | Bm", "Em | Em", "A | A"] },
+      "verse": { "label": "Strophe", "lines": ["D | D", "Bm | Bm", "Em | Em", "A | A", "D | D", "Bm | Bm", "Em | Em", "A | A"] }
+    },
+    "form": ["intro", "chorus", "verse", "chorus", "verse", "chorus"]
+  },
+  {
+    "id": "wackelkontakt", "title": "Wackelkontakt", "artist": "Oimara", "year": 2025,
+    "genres": ["Charts", "Schlager"], "difficulty": 2, "bpm": 171, "timeSignature": "4/4", "key": "?", "capo": 0,
+    "chords": [], "strum": "rock", "pianoPattern": "pop", "charts": true, "verified": false, "confidence": "niedrig", "incomplete": true,
+    "note": "Akkordblatt fehlt noch: Die Quellen widersprechen sich (eine nennt Fm, G, Gm, C, eine andere die Tonart a-Moll). Trag die Akkorde gern selbst ein.",
+    "sources": ["https://www.guitartabsexplorer.com/oimara/wackelkontakt-chords", "https://songs.klang.io/en/s/Oimara/Wackelkontakt/1SXQfd8f-o0"],
+    "sections": {},
+    "form": []
+  },
+  {
+    "id": "tau-mich-auf", "title": "Tau mich auf", "artist": "Zartmann", "year": 2025,
+    "genres": ["Charts", "Deutschpop"], "difficulty": 3, "bpm": 125, "timeSignature": "4/4", "key": "D", "capo": 0,
+    "chords": ["D", "F#m", "G", "Bm", "A"], "strum": "achtel", "pianoPattern": "pop", "charts": true, "verified": false, "confidence": "niedrig",
+    "note": "Belegt ist nur die Grundfolge D – F#m G – Bm – F#m A. Die Zeilen sind geschätzt.",
+    "sources": ["https://openmusic.academy/docs/RJwgUmNKboxbLhL4X3w3rM", "https://songs.klang.io/en/s/Zartmann/tau%20mich%20auf/M0_z5WmMV-c"],
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["D | F#m G", "Bm | F#m A", "D | F#m G", "Bm | F#m A"] },
+      "chorus": { "label": "Refrain", "lines": ["D | F#m G", "Bm | F#m A", "D | F#m G", "Bm | F#m A"] }
+    },
+    "form": ["verse", "chorus", "verse", "chorus", "chorus"]
+  },
+  {
+    "id": "ordinary", "title": "Ordinary", "artist": "Alex Warren", "year": 2025,
+    "genres": ["Charts", "Pop"], "difficulty": 3, "bpm": 112, "timeSignature": "4/4", "key": "D", "capo": 0,
+    "chords": ["Em", "D", "D/F#", "G", "A", "Bm", "F#m"], "strum": "ballade", "pianoPattern": "arpeggio", "charts": true, "verified": false, "confidence": "mittel",
+    "note": "Die Quelle hat keine Abschnittsnamen; die Einteilung hier ist meine.",
+    "sources": ["https://chordier-2gi.pages.dev/ordinary-chords/"],
+    "sections": {
+      "verse": { "label": "Strophe", "lines": ["Em | Em", "D | D", "Em | Em", "D | D", "Em | Em", "D | D", "D | D"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["Em | Em", "D | D", "Em | Em", "D | D"] },
+      "chorus": { "label": "Refrain", "lines": ["Em D/F# | G", "A | Bm A", "D/F# Em | D/F# G", "A | Bm A"] },
+      "verse2": { "label": "Strophe 2", "lines": ["Em | D", "Em | Em", "D | D", "Em | Em", "Em | Em", "D | D"] },
+      "bridge": { "label": "Bridge", "lines": ["Em D/F# | A", "A | D/F#", "Em D/F# | G A | Bm", "A | A"] },
+      "chorusLast": { "label": "Letzter Refrain", "lines": ["Em | D", "Em D/F# | G", "A | Bm A", "Em F#m | G", "A | Bm A", "D/F# Em | D/F# G", "A | Bm A"] }
+    },
+    "form": ["verse", "pre", "chorus", "verse2", "chorus", "chorus", "bridge", "chorusLast"]
+  },
+  {
+    "id": "golden", "title": "Golden", "artist": "HUNTR/X", "year": 2025,
+    "genres": ["Charts", "Pop"], "difficulty": 2, "bpm": 123, "timeSignature": "4/4", "key": "G", "capo": 0,
+    "chords": ["C", "G", "D", "Em", "D/F#", "Cmaj7", "Bm"], "strum": "rock", "pianoPattern": "pop", "charts": true, "verified": false, "confidence": "mittel",
+    "note": "Strophe und Bridge enthalten nicht-englische Zeilen, dort ist die Zeilenzuordnung ungefähr.",
+    "sources": ["https://chordsworld.com/kpop-demon-hunters-golden-chords-huntr-x/"],
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["C | G | D | Em", "C | G | D | D"] },
+      "verse": { "label": "Strophe", "lines": ["C | G", "G | D | Em", "C | C", "G | G", "D | D", "Em | Em", "C | C", "G | G", "D | D", "Em | Em"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["C | G", "D | Em", "C | G", "D | D"] },
+      "chorus": { "label": "Refrain", "lines": ["C | C", "D | D", "G | G", "D/F# | D/F#", "Em | Em", "C | Cmaj7", "D | D", "G | D/F#", "Em | Em"] },
+      "post": { "label": "Post-Chorus", "lines": ["C | C", "D | D", "G | D/F#", "Em | Em", "C | C", "G | D/F#", "Em | Em"] },
+      "bridge": { "label": "Bridge", "lines": ["Em", "D", "D", "Cmaj7", "G", "D", "D", "Cmaj7", "Em", "D", "Bm | C", "Em", "Bm", "C | D"] },
+      "outro": { "label": "Outro", "lines": ["C", "D", "G", "D/F#", "Em", "C", "G", "D", "Em", "C | G | D"] }
+    },
+    "form": ["intro", "verse", "pre", "chorus", "post", "verse", "pre", "chorus", "bridge", "chorus", "post", "outro"]
+  },
+  {
+    "id": "the-fate-of-ophelia", "title": "The Fate of Ophelia", "artist": "Taylor Swift", "year": 2025,
+    "genres": ["Charts", "Pop"], "difficulty": 3, "bpm": 124, "timeSignature": "4/4", "key": "Gm", "capo": 3,
+    "chords": ["Em", "Bm", "D", "A", "G"], "strum": "achtel", "pianoPattern": "pop", "charts": true, "verified": false, "confidence": "mittel",
+    "note": "Die Quelle notiert Gm, Dm, F, C und Bb. Hier mit Kapo 3 in leichteren Griffen.",
+    "sources": ["https://www.chords-and-tabs.net/song/name/taylor-swift-the-fate-of-ophelia"],
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["Em | Bm | D | A | A"] },
+      "verse": { "label": "Strophe", "lines": ["Em", "Bm", "D", "D", "Em", "Bm", "D", "A"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["Em", "Bm | D", "A | Em | Bm", "D | A"] },
+      "chorus": { "label": "Refrain", "lines": ["G | D", "Bm", "A", "G", "D | Bm", "Em | Bm", "D | A", "Em | Bm", "D | A", "Em"] },
+      "verse2": { "label": "Strophe 2", "lines": ["Em", "Bm", "D | A", "A", "Bm", "D", "A"] },
+      "pre2": { "label": "Pre-Chorus 2", "lines": ["Em", "Bm", "D | A", "Em | Bm | D"] },
+      "bridge": { "label": "Bridge", "lines": ["Em", "Bm", "D", "A", "Em", "Bm", "D", "A"] },
+      "ending": { "label": "Schluss", "lines": ["Em", "Bm | D"] }
+    },
+    "form": ["intro", "verse", "pre", "chorus", "verse2", "pre2", "chorus", "bridge", "chorus", "ending"]
+  },
+  {
+    "id": "die-with-a-smile", "title": "Die With A Smile", "artist": "Lady Gaga & Bruno Mars", "year": 2024,
+    "genres": ["Charts", "Pop"], "difficulty": 3, "bpm": 79, "timeSignature": "4/4", "key": "A", "capo": 2,
+    "chords": ["Gmaj7", "Cmaj7", "Bm7", "Esus4", "E", "Am", "D7", "Em", "G", "D/F#", "Am9", "D6", "B7", "A"], "strum": "ballade", "pianoPattern": "arpeggio", "charts": true, "verified": false, "confidence": "mittel",
+    "note": "Die Quelle markiert im Refrain einen Durchgangsakkord („A#“), den ich weggelassen habe.",
+    "sources": ["https://www.guitartabsexplorer.com/lady-gaga/die-with-a-smile-crd"],
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["Gmaj7 | Cmaj7"] },
+      "verse": { "label": "Strophe", "lines": ["Gmaj7 | Cmaj7", "Gmaj7 | Gmaj7", "Cmaj7 | Cmaj7", "Cmaj7 | Cmaj7"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["Gmaj7 | Gmaj7", "Bm7 | Bm7", "Esus4 | Esus4", "E | E"] },
+      "chorus": { "label": "Refrain", "lines": ["Am | D7 | Bm7 | Em", "Am | D7 | Bm7 | Em", "Am | D7 | G D/F# | Em", "Am | D7 | Gmaj7 | Cmaj7"] },
+      "bridge": { "label": "Bridge", "lines": ["Bm7 | Em", "Am | D7", "Bm7 | Em"] },
+      "interlude": { "label": "Zwischenspiel", "lines": ["Am9 | D6 | Bm7 | Em", "Am9 | D6 | Bm7 | Em"] },
+      "chorusLast": { "label": "Letzter Refrain", "lines": ["Am | D7 | Bm7 | Em", "Am | D7 | Bm7 | Em", "Am | D7 | G D/F# | Em", "Am | B7 | Em | A", "Am | D7 | Gmaj7 | Cmaj7"] },
+      "outro": { "label": "Outro", "lines": ["Gmaj7"] }
+    },
+    "form": ["intro", "verse", "pre", "chorus", "verse", "pre", "chorus", "bridge", "interlude", "chorusLast", "outro"]
+  },
+  {
+    "id": "birds-of-a-feather", "title": "Birds of a Feather", "artist": "Billie Eilish", "year": 2024,
+    "genres": ["Charts", "Pop"], "difficulty": 2, "bpm": 105, "timeSignature": "4/4", "key": "D", "capo": 2,
+    "chords": ["C", "Am", "Dm", "G"], "strum": "achtel", "pianoPattern": "pop", "charts": true, "verified": false, "confidence": "mittel",
+    "sources": ["https://www.guitartabsexplorer.com/billie-eilish/birds-of-a-feather-chords"],
+    "sections": {
+      "intro": { "label": "Intro", "lines": ["C | C"] },
+      "verse": { "label": "Strophe", "lines": ["C | C", "Am | Am", "Dm | Dm", "G | G", "C | C", "Am | Am", "Dm | Dm", "G | G"] },
+      "refrain": { "label": "Refrain", "lines": ["C | Am", "Am | Am", "Dm | Dm", "G | G"] },
+      "pre": { "label": "Pre-Chorus", "lines": ["C | Am", "Dm | Dm", "G | G"] },
+      "chorus": { "label": "Chorus", "lines": ["C | C", "Am | Am", "Dm | Dm", "G | G"] },
+      "outro": { "label": "Outro", "lines": ["C | Am | Dm | G"] }
+    },
+    "form": ["intro", "verse", "refrain", "pre", "chorus", "verse", "pre", "chorus", "refrain", "outro"]
+  }
+]

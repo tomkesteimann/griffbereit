@@ -1,0 +1,292 @@
+{
+  "instrument": "ukulele",
+  "sections": [
+    {
+      "id": "u-grundlagen",
+      "title": "Grundlagen",
+      "description": "Halten, stimmen und dein erster Akkord.",
+      "skippableFor": ["wiedereinsteiger", "fortgeschritten"],
+      "units": [
+        {
+          "id": "u-hallo",
+          "title": "Hallo Ukulele",
+          "description": "Haltung, Saiten, erster Anschlag.",
+          "minutes": 3,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Locker halten", "body": "Die Ukulele liegt leicht schräg vor deinem Bauch, der rechte Unterarm hält sie sanft gegen den Körper.\n\nDie linke Hand trägt nichts – sie greift nur.", "illustration": "ukulele-hold" },
+            { "type": "info", "title": "Vier Saiten", "body": "Von oben (Kopf) nach unten (Füße) heißen sie G – C – E – A.\n\nMerksatz: „Gute Cola Erfrischt Alle.“\n\nDie G-Saite ist höher als die C-Saite. Das ist Absicht und macht den typischen Ukulele-Klang.", "tip": "Stimm die Ukulele vor jedem Üben mit einer Stimmgerät-App. Ein eingebautes Stimmgerät kommt später." },
+            { "type": "pattern", "pattern": "viertel", "chords": [], "bpm": 60, "bars": 4 }
+          ]
+        },
+        {
+          "id": "u-c",
+          "title": "Dein erster Akkord",
+          "description": "C-Dur mit nur einem Finger.",
+          "minutes": 3,
+          "teaches": ["C"],
+          "cards": [
+            { "type": "learnChord", "chord": "C" },
+            { "type": "pattern", "pattern": "viertel", "chords": ["C"], "bpm": 60, "bars": 4 },
+            { "type": "pattern", "pattern": "viertel", "chords": ["C"], "bpm": 70, "bars": 4 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-erste-akkorde",
+      "title": "Erste Akkorde",
+      "description": "C, Am, F und G – die vier, mit denen alles beginnt.",
+      "skippableFor": ["fortgeschritten"],
+      "units": [
+        {
+          "id": "u-am",
+          "title": "Akkord Am",
+          "description": "Wieder nur ein Finger.",
+          "minutes": 3,
+          "teaches": ["Am"],
+          "cards": [
+            { "type": "learnChord", "chord": "Am" },
+            { "type": "changeDrill", "chords": ["C", "Am"], "bpm": 55, "beatsPerChord": 4, "bars": 8 }
+          ]
+        },
+        {
+          "id": "u-f",
+          "title": "Akkord F",
+          "description": "Zwei Finger, und Am wird zu F.",
+          "minutes": 4,
+          "teaches": ["F"],
+          "cards": [
+            { "type": "learnChord", "chord": "F" },
+            { "type": "changeDrill", "chords": ["Am", "F"], "bpm": 55, "beatsPerChord": 4, "bars": 8 },
+            { "type": "changesPerMinute", "chords": ["C", "F"] }
+          ]
+        },
+        {
+          "id": "u-g",
+          "title": "Akkord G",
+          "description": "Das kleine Dreieck.",
+          "minutes": 4,
+          "teaches": ["G"],
+          "cards": [
+            { "type": "learnChord", "chord": "G" },
+            { "type": "changeDrill", "chords": ["C", "G"], "bpm": 55, "beatsPerChord": 4, "bars": 8 },
+            { "type": "changesPerMinute", "chords": ["C", "G"] }
+          ]
+        },
+        {
+          "id": "u-erster-song",
+          "title": "Dein erster Song",
+          "description": "C – G – Am – F: die berühmteste Folge der Popmusik.",
+          "minutes": 5,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Vier Akkorde, viele Songs", "body": "C, G, Am und F stecken in unzähligen Hits.\n\nWenn ein Wechsel hakt: Lass lieber einen Schlag aus, als anzuhalten. Der Rhythmus ist wichtiger als jeder Ton." },
+            { "type": "changeDrill", "chords": ["C", "G", "Am", "F"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-wechsel",
+      "title": "Akkordwechsel",
+      "description": "Schneller wechseln, neue Moll-Farben.",
+      "skippableFor": ["fortgeschritten"],
+      "units": [
+        {
+          "id": "u-wechsel-1",
+          "title": "Zwei Schläge pro Akkord",
+          "description": "Jetzt wird's flotter.",
+          "minutes": 4,
+          "teaches": [],
+          "cards": [
+            { "type": "changeDrill", "chords": ["C", "Am", "F", "G"], "bpm": 70, "beatsPerChord": 2, "bars": 8 },
+            { "type": "changesPerMinute", "chords": ["Am", "F"] },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "u-em",
+          "title": "Akkord Em",
+          "description": "Drei Finger, ein schräges Treppchen.",
+          "minutes": 4,
+          "teaches": ["Em"],
+          "cards": [
+            { "type": "learnChord", "chord": "Em" },
+            { "type": "changeDrill", "chords": ["C", "Em", "Am", "G"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "u-g7",
+          "title": "G7 und C7",
+          "description": "Septakkorde für den Swing.",
+          "minutes": 4,
+          "teaches": ["G7", "C7"],
+          "cards": [
+            { "type": "learnChord", "chord": "G7" },
+            { "type": "learnChord", "chord": "C7" },
+            { "type": "changeDrill", "chords": ["C", "C7", "F", "G7"], "bpm": 65, "beatsPerChord": 4, "bars": 8 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-rhythmus",
+      "title": "Schlagmuster",
+      "description": "Vom Viertel zum Insel-Muster.",
+      "skippableFor": ["fortgeschritten"],
+      "units": [
+        {
+          "id": "u-r1",
+          "title": "Ab und auf",
+          "description": "Der Zeigefinger pendelt.",
+          "minutes": 3,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Mit dem Zeigefinger", "body": "Schlag abwärts mit dem Fingernagel, aufwärts mit der Fingerkuppe. Die Bewegung kommt aus dem Handgelenk.\n\nAbwärts auf die Zahl, aufwärts auf das „und“." },
+            { "type": "pattern", "pattern": "achtel", "chords": ["C"], "bpm": 60, "bars": 4 },
+            { "type": "pattern", "pattern": "achtel", "chords": ["C", "Am", "F", "G"], "bpm": 60, "bars": 8 }
+          ]
+        },
+        {
+          "id": "u-r2",
+          "title": "Das Insel-Muster",
+          "description": "Ab, ab-auf, auf-ab-auf.",
+          "minutes": 4,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Der Ukulele-Klassiker", "body": "Dieses Muster kennt jede*r Ukulele-Spieler*in. Die Hand schwingt durch, auch wenn sie in den Lücken die Saiten nicht trifft.\n\nSprich mit: „Ab – ab auf – auf ab auf.“" },
+            { "type": "pattern", "pattern": "lagerfeuer", "chords": ["C"], "bpm": 65, "bars": 4 },
+            { "type": "pattern", "pattern": "lagerfeuer", "chords": ["C", "G", "Am", "F"], "bpm": 70, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-neue-akkorde",
+      "title": "Neue Akkorde",
+      "description": "D, Dm, A, Septimen und Bb.",
+      "skippableFor": [],
+      "units": [
+        {
+          "id": "u-d",
+          "title": "D und Dm",
+          "description": "Drei Finger in einer Reihe.",
+          "minutes": 4,
+          "teaches": ["D", "Dm"],
+          "cards": [
+            { "type": "learnChord", "chord": "D" },
+            { "type": "changeDrill", "chords": ["G", "D"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "learnChord", "chord": "Dm" },
+            { "type": "changeDrill", "chords": ["Dm", "G", "C"], "bpm": 60, "beatsPerChord": 4, "bars": 12 }
+          ]
+        },
+        {
+          "id": "u-a",
+          "title": "A, A7 und D7",
+          "description": "Neue Tonarten entdecken.",
+          "minutes": 4,
+          "teaches": ["A", "A7", "D7"],
+          "cards": [
+            { "type": "learnChord", "chord": "A" },
+            { "type": "learnChord", "chord": "A7" },
+            { "type": "learnChord", "chord": "D7" },
+            { "type": "changeDrill", "chords": ["D", "A7", "D", "G"], "bpm": 65, "beatsPerChord": 4, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "u-farben",
+          "title": "Farbakkorde",
+          "description": "E7, Em7, Am7 und Cmaj7.",
+          "minutes": 4,
+          "teaches": ["E7", "Em7", "Am7", "Cmaj7"],
+          "cards": [
+            { "type": "learnChord", "chord": "E7" },
+            { "type": "learnChord", "chord": "Am7" },
+            { "type": "changeDrill", "chords": ["Am", "E7"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "learnChord", "chord": "Em7" },
+            { "type": "learnChord", "chord": "Cmaj7" },
+            { "type": "changeDrill", "chords": ["Cmaj7", "Am7", "Em7", "G"], "bpm": 65, "beatsPerChord": 4, "bars": 8 }
+          ]
+        },
+        {
+          "id": "u-bb",
+          "title": "Akkord Bb",
+          "description": "Dein erster kleiner Barré.",
+          "minutes": 4,
+          "teaches": ["Bb"],
+          "cards": [
+            { "type": "learnChord", "chord": "Bb" },
+            { "type": "changeDrill", "chords": ["F", "Bb", "C"], "bpm": 55, "beatsPerChord": 4, "bars": 12 },
+            { "type": "songSection" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u-fortgeschritten",
+      "title": "Für Fortgeschrittene",
+      "description": "Barré-Formen, E und sus-Akkorde.",
+      "skippableFor": [],
+      "units": [
+        {
+          "id": "u-bm",
+          "title": "Bm, B7 und F#m",
+          "description": "Verschiebbare Formen im 2. Bund.",
+          "minutes": 5,
+          "teaches": ["Bm", "B7", "F#m"],
+          "cards": [
+            { "type": "learnChord", "chord": "Bm" },
+            { "type": "learnChord", "chord": "F#m" },
+            { "type": "changeDrill", "chords": ["D", "Bm", "F#m", "A"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "learnChord", "chord": "B7" },
+            { "type": "changeDrill", "chords": ["Em", "B7"], "bpm": 60, "beatsPerChord": 4, "bars": 8 }
+          ]
+        },
+        {
+          "id": "u-e",
+          "title": "Der gefürchtete E-Akkord",
+          "description": "Mit Geduld und Humor.",
+          "minutes": 4,
+          "teaches": ["E"],
+          "cards": [
+            { "type": "learnChord", "chord": "E" },
+            { "type": "changeDrill", "chords": ["A", "E"], "bpm": 50, "beatsPerChord": 4, "bars": 8 }
+          ]
+        },
+        {
+          "id": "u-sus",
+          "title": "sus und add",
+          "description": "Dsus4, Asus4, A7sus4, Cadd9, Gmaj7.",
+          "minutes": 5,
+          "teaches": ["Dsus4", "Asus4", "A7sus4", "Cadd9", "Gmaj7"],
+          "cards": [
+            { "type": "learnChord", "chord": "Dsus4" },
+            { "type": "learnChord", "chord": "Asus4" },
+            { "type": "learnChord", "chord": "A7sus4" },
+            { "type": "learnChord", "chord": "Cadd9" },
+            { "type": "learnChord", "chord": "Gmaj7" },
+            { "type": "changeDrill", "chords": ["Em7", "G", "Dsus4", "A7sus4"], "bpm": 70, "beatsPerChord": 2, "bars": 8 }
+          ]
+        },
+        {
+          "id": "u-moll",
+          "title": "Gm, Cm und C#m",
+          "description": "Dunkle Farben für Balladen.",
+          "minutes": 4,
+          "teaches": ["Gm", "Cm", "C#m"],
+          "cards": [
+            { "type": "learnChord", "chord": "Gm" },
+            { "type": "learnChord", "chord": "Cm" },
+            { "type": "changeDrill", "chords": ["Gm", "Cm", "F", "Bb"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "learnChord", "chord": "C#m" }
+          ]
+        }
+      ]
+    }
+  ]
+}

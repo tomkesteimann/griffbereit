@@ -1,0 +1,78 @@
+{
+  "strum": {
+    "viertel": {
+      "name": "Viertel abwärts",
+      "description": "Auf jeden Schlag einmal abwärts. Der ruhigste Einstieg.",
+      "beats": 4,
+      "slots": "D.D.D.D."
+    },
+    "achtel": {
+      "name": "Ab und auf",
+      "description": "Abwärts auf den Schlag, aufwärts dazwischen. Die Hand bleibt immer in Bewegung.",
+      "beats": 4,
+      "slots": "DUDUDUDU"
+    },
+    "lagerfeuer": {
+      "name": "Lagerfeuer-Muster",
+      "description": "Ab, ab-auf, auf-ab-auf. Passt zu unzähligen Songs. Bei Pausen schwingt die Hand trotzdem weiter.",
+      "beats": 4,
+      "slots": "D.DU.UDU"
+    },
+    "rock": {
+      "name": "Treibendes Muster",
+      "description": "Kräftig auf 1 und 3, mit kleinen Aufschlägen dazwischen. Gut für Rock und Schlager.",
+      "beats": 4,
+      "slots": "D.DUD.DU"
+    },
+    "ballade": {
+      "name": "Balladen-Muster",
+      "description": "Lange klingen lassen, am Ende des Takts ein kleiner Schubs.",
+      "beats": 4,
+      "slots": "D...D.DU"
+    },
+    "sechsachtel": {
+      "name": "Wiegendes 6/8",
+      "description": "Zwei Gruppen zu je drei. Betont die 1 und die 4.",
+      "beats": 2,
+      "slots": "D.UD.U"
+    }
+  },
+  "piano": {
+    "ganze": {
+      "name": "Akkord halten",
+      "description": "Beide Hände zusammen auf die 1, dann klingen lassen.",
+      "beats": 4,
+      "slots": "B......."
+    },
+    "viertel": {
+      "name": "Akkord auf jeden Schlag",
+      "description": "Links der Grundton auf die 1, rechts der Akkord auf jeden Schlag.",
+      "beats": 4,
+      "slots": "B.R.R.R."
+    },
+    "bass-akkord": {
+      "name": "Bass – Akkord",
+      "description": "Links Grundton, rechts Akkord, immer abwechselnd. Der Klassiker.",
+      "beats": 4,
+      "slots": "L.R.L.R."
+    },
+    "pop": {
+      "name": "Pop-Begleitung",
+      "description": "Drei-drei-zwei: Akkord auf 1, dann auf die 2-und und die 4. Klingt sofort nach Radio.",
+      "beats": 4,
+      "slots": "B..R..R."
+    },
+    "arpeggio": {
+      "name": "Gebrochener Akkord",
+      "description": "Links der Grundton, rechts die Akkordtöne einzeln nacheinander.",
+      "beats": 4,
+      "slots": "L.1.3.5."
+    },
+    "sechsachtel": {
+      "name": "Wiegendes 6/8",
+      "description": "Grundton auf 1, Akkord auf 4.",
+      "beats": 2,
+      "slots": "B..R.."
+    }
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "instrument": "guitar",
+  "sections": [
+    {
+      "id": "g-grundlagen",
+      "title": "Grundlagen",
+      "description": "Halten, stimmen, anschlagen – und dein erster Akkord.",
+      "skippableFor": ["wiedereinsteiger", "fortgeschritten"],
+      "units": [
+        {
+          "id": "g-hallo",
+          "title": "Hallo Gitarre",
+          "description": "Haltung, Saiten und der erste Anschlag.",
+          "minutes": 3,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Bequem sitzen", "body": "Setz dich aufrecht auf einen Stuhl ohne Armlehnen. Der Gitarrenkörper liegt auf deinem rechten Oberschenkel, der Hals zeigt leicht nach oben.\n\nSchultern locker lassen. Wenn irgendwas zieht: kurz ausschütteln.", "illustration": "guitar-hold" },
+            { "type": "info", "title": "Die sechs Saiten", "body": "Von der dicksten zur dünnsten heißen sie E – A – D – G – H – E.\n\nMerksatz: „Eine Alte Dame Geht Heute Einkaufen.“\n\nInternational heißt die H-Saite übrigens B.", "tip": "Stimm die Gitarre vor jedem Üben mit einer Stimmgerät-App. Ein eingebautes Stimmgerät kommt später." },
+            { "type": "pattern", "pattern": "viertel", "chords": [], "bpm": 60, "bars": 4 }
+          ]
+        },
+        {
+          "id": "g-em",
+          "title": "Dein erster Akkord",
+          "description": "e-Moll: zwei Finger, sechs Saiten, ein großer Klang.",
+          "minutes": 3,
+          "teaches": ["Em"],
+          "cards": [
+            { "type": "learnChord", "chord": "Em" },
+            { "type": "info", "title": "So klingt's sauber", "body": "Drück mit den Fingerspitzen, nicht mit der Fingerfläche. Die Finger stehen kurz vor dem Bundstäbchen, nicht genau darauf.\n\nSchnarrt eine Saite? Etwas fester drücken oder den Finger näher ans Bundstäbchen schieben." },
+            { "type": "pattern", "pattern": "viertel", "chords": ["Em"], "bpm": 60, "bars": 4 },
+            { "type": "pattern", "pattern": "viertel", "chords": ["Em"], "bpm": 70, "bars": 4 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-erste-akkorde",
+      "title": "Erste Akkorde",
+      "description": "G, D, C und Am – damit kannst du schon dutzende Songs spielen.",
+      "skippableFor": ["fortgeschritten"],
+      "units": [
+        {
+          "id": "g-g",
+          "title": "Akkord G",
+          "description": "Der Lagerfeuer-König.",
+          "minutes": 3,
+          "teaches": ["G"],
+          "cards": [
+            { "type": "learnChord", "chord": "G" },
+            { "type": "pattern", "pattern": "viertel", "chords": ["G"], "bpm": 60, "bars": 4 },
+            { "type": "changeDrill", "chords": ["Em", "G"], "bpm": 50, "beatsPerChord": 4, "bars": 8 }
+          ]
+        },
+        {
+          "id": "g-d",
+          "title": "Akkord D",
+          "description": "Das kleine Dreieck auf den hellen Saiten.",
+          "minutes": 4,
+          "teaches": ["D"],
+          "cards": [
+            { "type": "learnChord", "chord": "D" },
+            { "type": "changeDrill", "chords": ["G", "D"], "bpm": 50, "beatsPerChord": 4, "bars": 8 },
+            { "type": "changesPerMinute", "chords": ["G", "D"] }
+          ]
+        },
+        {
+          "id": "g-c",
+          "title": "Akkord C",
+          "description": "Die Treppe – und dein Ticket zu vielen Songs.",
+          "minutes": 4,
+          "teaches": ["C"],
+          "cards": [
+            { "type": "learnChord", "chord": "C" },
+            { "type": "changeDrill", "chords": ["C", "G"], "bpm": 50, "beatsPerChord": 4, "bars": 8 },
+            { "type": "changesPerMinute", "chords": ["C", "G"] }
+          ]
+        },
+        {
+          "id": "g-erster-song",
+          "title": "Dein erster Song",
+          "description": "Vier Akkorde, ein echter Song.",
+          "minutes": 5,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Vier Akkorde, viele Songs", "body": "Mit G, D, Em und C spielst du die Akkordfolge, auf der unzählige Hits aufbauen.\n\nKeine Sorge, wenn ein Wechsel noch hakt: Lass lieber einen Schlag aus, als anzuhalten. Der Rhythmus ist wichtiger als jeder Ton." },
+            { "type": "changeDrill", "chords": ["G", "D", "Em", "C"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "g-am",
+          "title": "Akkord Am",
+          "description": "a-Moll – die traurig-schöne Farbe.",
+          "minutes": 4,
+          "teaches": ["Am"],
+          "cards": [
+            { "type": "learnChord", "chord": "Am" },
+            { "type": "changeDrill", "chords": ["Am", "C"], "bpm": 55, "beatsPerChord": 4, "bars": 8 },
+            { "type": "changesPerMinute", "chords": ["Am", "C"] },
+            { "type": "songSection" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-wechsel",
+      "title": "Akkordwechsel",
+      "description": "Schneller und entspannter von Griff zu Griff.",
+      "skippableFor": ["fortgeschritten"],
+      "units": [
+        {
+          "id": "g-wechsel-1",
+          "title": "Ankerfinger",
+          "description": "Finger, die liegen bleiben, sparen Zeit.",
+          "minutes": 4,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Ankerfinger", "body": "Zwischen C und Am bleiben Zeige- und Mittelfinger einfach liegen. Nur der Ringfinger wandert.\n\nSuch bei jedem Wechsel zuerst: Welcher Finger darf bleiben?" },
+            { "type": "changeDrill", "chords": ["C", "Am"], "bpm": 70, "beatsPerChord": 2, "bars": 8 },
+            { "type": "changesPerMinute", "chords": ["G", "Em"] },
+            { "type": "changeDrill", "chords": ["G", "Em"], "bpm": 70, "beatsPerChord": 2, "bars": 8 }
+          ]
+        },
+        {
+          "id": "g-wechsel-2",
+          "title": "Der Vier-Akkorde-Kreis",
+          "description": "G – D – Em – C, immer schneller.",
+          "minutes": 4,
+          "teaches": [],
+          "cards": [
+            { "type": "changeDrill", "chords": ["G", "D", "Em", "C"], "bpm": 70, "beatsPerChord": 4, "bars": 8 },
+            { "type": "changeDrill", "chords": ["G", "D", "Em", "C"], "bpm": 80, "beatsPerChord": 2, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "g-wechsel-3",
+          "title": "Ein Klassiker",
+          "description": "Ein ganzer Song mit G, D, Am und C.",
+          "minutes": 5,
+          "teaches": [],
+          "cards": [
+            { "type": "changesPerMinute", "chords": ["D", "Am"] },
+            { "type": "songSection", "songId": "knockin-on-heavens-door", "section": "verse" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-rhythmus",
+      "title": "Rhythmus & Schlagmuster",
+      "description": "Vom Viertel zum Lagerfeuer-Muster.",
+      "skippableFor": ["fortgeschritten"],
+      "units": [
+        {
+          "id": "g-r1",
+          "title": "Ab und auf",
+          "description": "Die Hand pendelt wie ein Metronom.",
+          "minutes": 3,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Locker aus dem Handgelenk", "body": "Stell dir vor, du schüttelst Wasser von der Hand. Die Bewegung kommt aus dem Handgelenk, nicht aus dem Arm.\n\nAbwärts auf die Zahl, aufwärts auf das „und“ dazwischen." },
+            { "type": "pattern", "pattern": "achtel", "chords": ["G"], "bpm": 60, "bars": 4 },
+            { "type": "pattern", "pattern": "achtel", "chords": ["G", "C"], "bpm": 60, "bars": 8 }
+          ]
+        },
+        {
+          "id": "g-r2",
+          "title": "Das Lagerfeuer-Muster",
+          "description": "Ab, ab-auf, auf-ab-auf.",
+          "minutes": 4,
+          "teaches": [],
+          "cards": [
+            { "type": "info", "title": "Der Trick mit der Pause", "body": "Beim Lagerfeuer-Muster gibt es Lücken. Die Hand schwingt trotzdem weiter – sie trifft die Saiten nur nicht.\n\nSprich mit: „Ab – ab auf – auf ab auf.“" },
+            { "type": "pattern", "pattern": "lagerfeuer", "chords": ["G"], "bpm": 60, "bars": 4 },
+            { "type": "pattern", "pattern": "lagerfeuer", "chords": ["G", "D", "Em", "C"], "bpm": 65, "bars": 8 }
+          ]
+        },
+        {
+          "id": "g-r3",
+          "title": "Muster im Song",
+          "description": "Schlagmuster und Wechsel zusammen.",
+          "minutes": 5,
+          "teaches": [],
+          "cards": [
+            { "type": "pattern", "pattern": "lagerfeuer", "chords": ["Em", "C", "G", "D"], "bpm": 75, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-neue-akkorde",
+      "title": "Neue Akkorde",
+      "description": "A, E, Dm, Septakkorde und Farbakkorde.",
+      "skippableFor": [],
+      "units": [
+        {
+          "id": "g-a",
+          "title": "Akkord A",
+          "description": "Drei Finger auf engem Raum.",
+          "minutes": 4,
+          "teaches": ["A"],
+          "cards": [
+            { "type": "learnChord", "chord": "A" },
+            { "type": "changeDrill", "chords": ["A", "D"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "changesPerMinute", "chords": ["A", "D"] }
+          ]
+        },
+        {
+          "id": "g-e",
+          "title": "Akkord E",
+          "description": "Wie Em, mit einem Finger mehr.",
+          "minutes": 4,
+          "teaches": ["E"],
+          "cards": [
+            { "type": "learnChord", "chord": "E" },
+            { "type": "changeDrill", "chords": ["E", "A"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "g-dm",
+          "title": "Akkord Dm",
+          "description": "d-Moll – der melancholische Bruder von D.",
+          "minutes": 4,
+          "teaches": ["Dm"],
+          "cards": [
+            { "type": "learnChord", "chord": "Dm" },
+            { "type": "changeDrill", "chords": ["Dm", "Am"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "changeDrill", "chords": ["C", "Dm", "G"], "bpm": 65, "beatsPerChord": 4, "bars": 12 }
+          ]
+        },
+        {
+          "id": "g-7er",
+          "title": "Septakkorde",
+          "description": "E7, A7, B7 und D7 – ein bisschen Blues.",
+          "minutes": 5,
+          "teaches": ["E7", "A7", "B7", "D7"],
+          "cards": [
+            { "type": "learnChord", "chord": "E7" },
+            { "type": "learnChord", "chord": "A7" },
+            { "type": "learnChord", "chord": "B7" },
+            { "type": "learnChord", "chord": "D7" },
+            { "type": "changeDrill", "chords": ["E7", "A7", "E7", "B7"], "bpm": 60, "beatsPerChord": 4, "bars": 12 }
+          ]
+        },
+        {
+          "id": "g-sus",
+          "title": "sus-Akkorde",
+          "description": "Kleine Verzierungen mit großer Wirkung.",
+          "minutes": 4,
+          "teaches": ["Dsus4", "Dsus2", "Asus4", "Asus2"],
+          "cards": [
+            { "type": "learnChord", "chord": "Dsus4" },
+            { "type": "learnChord", "chord": "Dsus2" },
+            { "type": "changeDrill", "chords": ["D", "Dsus4", "D", "Dsus2"], "bpm": 60, "beatsPerChord": 2, "bars": 8 },
+            { "type": "learnChord", "chord": "Asus4" },
+            { "type": "learnChord", "chord": "Asus2" },
+            { "type": "changeDrill", "chords": ["A", "Asus4", "A", "Asus2"], "bpm": 60, "beatsPerChord": 2, "bars": 8 }
+          ]
+        },
+        {
+          "id": "g-farben",
+          "title": "Farbakkorde",
+          "description": "Em7, Cadd9, A7sus4 – der Sound der 90er.",
+          "minutes": 5,
+          "teaches": ["Em7", "Cadd9", "A7sus4"],
+          "cards": [
+            { "type": "learnChord", "chord": "Em7" },
+            { "type": "learnChord", "chord": "Cadd9" },
+            { "type": "learnChord", "chord": "A7sus4" },
+            { "type": "changeDrill", "chords": ["Em7", "G", "Dsus4", "A7sus4"], "bpm": 70, "beatsPerChord": 2, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "g-maj7",
+          "title": "Weiche Septimen",
+          "description": "Cmaj7, Fmaj7, Am7 und G7.",
+          "minutes": 4,
+          "teaches": ["Cmaj7", "Fmaj7", "Am7", "G7"],
+          "cards": [
+            { "type": "learnChord", "chord": "Cmaj7" },
+            { "type": "learnChord", "chord": "Fmaj7" },
+            { "type": "changeDrill", "chords": ["Cmaj7", "Fmaj7"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "learnChord", "chord": "Am7" },
+            { "type": "learnChord", "chord": "G7" },
+            { "type": "changeDrill", "chords": ["C", "Am7", "Fmaj7", "G7"], "bpm": 65, "beatsPerChord": 4, "bars": 8 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "g-barre",
+      "title": "Barré & Bassläufe",
+      "description": "F, Bm und Co. – der große Sprung.",
+      "skippableFor": [],
+      "units": [
+        {
+          "id": "g-f",
+          "title": "Der F-Akkord",
+          "description": "Dein erster Barré. Geduld lohnt sich.",
+          "minutes": 5,
+          "teaches": ["F"],
+          "cards": [
+            { "type": "info", "title": "Barré ohne Frust", "body": "Der Zeigefinger liegt quer über alle Saiten. Dreh ihn leicht auf die Seite, Richtung Kopfplatte – die harte Kante drückt besser.\n\nDer Daumen hinten am Hals drückt dagegen, etwa auf Höhe des Mittelfingers.\n\nEs dauert bei allen ein paar Wochen. Fmaj7 ist ein prima Ersatz, bis F sitzt." },
+            { "type": "learnChord", "chord": "F" },
+            { "type": "changeDrill", "chords": ["C", "F"], "bpm": 50, "beatsPerChord": 4, "bars": 8 },
+            { "type": "changesPerMinute", "chords": ["C", "F"] },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "g-bm",
+          "title": "Akkord Bm",
+          "description": "Halber Barré im 2. Bund.",
+          "minutes": 4,
+          "teaches": ["Bm"],
+          "cards": [
+            { "type": "learnChord", "chord": "Bm" },
+            { "type": "changeDrill", "chords": ["D", "Bm"], "bpm": 55, "beatsPerChord": 4, "bars": 8 },
+            { "type": "changeDrill", "chords": ["D", "Bm", "Em", "A"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "songSection" }
+          ]
+        },
+        {
+          "id": "g-fism-bb",
+          "title": "F#m und Bb",
+          "description": "Zwei verschiebbare Barré-Formen.",
+          "minutes": 5,
+          "teaches": ["F#m", "Bb"],
+          "cards": [
+            { "type": "learnChord", "chord": "F#m" },
+            { "type": "changeDrill", "chords": ["D", "F#m", "Bm", "A"], "bpm": 60, "beatsPerChord": 4, "bars": 8 },
+            { "type": "learnChord", "chord": "Bb" },
+            { "type": "changeDrill", "chords": ["F", "Bb", "C"], "bpm": 60, "beatsPerChord": 4, "bars": 12 }
+          ]
+        },
+        {
+          "id": "g-moll-barre",
+          "title": "Gm und Cm",
+          "description": "Moll-Barrés im 3. Bund.",
+          "minutes": 4,
+          "teaches": ["Gm", "Cm"],
+          "cards": [
+            { "type": "learnChord", "chord": "Gm" },
+            { "type": "learnChord", "chord": "Cm" },
+            { "type": "changeDrill", "chords": ["Gm", "Cm"], "bpm": 55, "beatsPerChord": 4, "bars": 8 }
+          ]
+        },
+        {
+          "id": "g-slash",
+          "title": "Bassläufe",
+          "description": "D/F# und G/B verbinden Akkorde mit einer Basslinie.",
+          "minutes": 4,
+          "teaches": ["D/F#", "G/B"],
+          "cards": [
+            { "type": "learnChord", "chord": "D/F#" },
+            { "type": "changeDrill", "chords": ["G", "D/F#", "Em"], "bpm": 70, "beatsPerChord": 2, "bars": 6 },
+            { "type": "learnChord", "chord": "G/B" },
+            { "type": "changeDrill", "chords": ["C", "G/B", "Am"], "bpm": 70, "beatsPerChord": 2, "bars": 6 },
+            { "type": "songSection" }
+          ]
+        }
+      ]
+    }
+  ]
+}
